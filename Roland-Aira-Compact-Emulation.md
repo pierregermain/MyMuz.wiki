@@ -15,3 +15,7 @@
 # Roland Aira Compact S6
 
 just use chrome [songmine.io](https://songmine.io/)
+
+# Roland Aira Compact E-4
+
+https://www.meldaproduction.com/MAutoPitch
