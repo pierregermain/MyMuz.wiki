@@ -12,6 +12,6 @@
  - Bass: 
     - BL-303 https://yoozmusic.com/yooz-bl-303/
 
-# Roland S6
+# Roland Aira Compact S6
 
 just use chrome [songmine.io](https://songmine.io/)
