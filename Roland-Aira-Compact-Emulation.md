@@ -14,4 +14,4 @@
 
 # Roland S6
 
-just use chrome [(songmine.io)]([https://songmine.io/])
+just use chrome [songmine.io](https://songmine.io/)
