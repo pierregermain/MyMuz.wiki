@@ -30,6 +30,7 @@ Uso de Ableton Live:
 
 Síntesis y sampling - Nivel 2 (2º trimestre)
  - Aspectos avanzados de Ableton LIve Suite
+     https://www.youtube.com/watch?v=gBTjPGnOz0Q&list=PL9oiyAGA6zOROrKH_aYDrInJMzTOMQ0kz
  - Efectos MIDI
  - Analog
  - Push
