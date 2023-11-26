@@ -2,6 +2,8 @@ https://escuela.microfusa.com/online-produccion-de-musica-electronica.html
 
 Uso de Ableton Live:
 
+https://www.youtube.com/@NicoAstegiano/playlists
+
  - Conceptos de producción.
    - https://www.youtube.com/watch?v=NJMHylIbcq4
    - https://www.youtube.com/watch?v=hnu1SjOc2aA
