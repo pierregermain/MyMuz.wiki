@@ -32,8 +32,11 @@ Síntesis y sampling - Nivel 2 (2º trimestre)
  - Aspectos avanzados de Ableton LIve Suite
      https://www.youtube.com/watch?v=gBTjPGnOz0Q&list=PL9oiyAGA6zOROrKH_aYDrInJMzTOMQ0kz
  - Efectos MIDI
+https://www.youtube.com/watch?v=G2DXxaLU6kc
  - Analog
+     https://www.youtube.com/watch?v=2ahj64ZL42Y
  - Push
+     https://www.youtube.com/watch?v=9AUvAKwzI8E
  - Wavetable, Collision, Tension, Electric y Operator
  - Simpler, Sampler e Impulse
  - Producción con loops
