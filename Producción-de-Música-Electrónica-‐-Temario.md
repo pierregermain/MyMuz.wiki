@@ -3,9 +3,15 @@ https://escuela.microfusa.com/online-produccion-de-musica-electronica.html
 Uso de Ableton Live:
 
  - Conceptos de producción.
+  - https://www.youtube.com/watch?v=NJMHylIbcq4
+  - https://www.youtube.com/watch?v=hnu1SjOc2aA
  - Fundamentos de sonido y equipo para la producción.
+   - https://www.youtube.com/watch?v=Q3p9HUVsaqo
+   - https://www.youtube.com/watch?v=Zk2xso7HZIs
  - Estaciones de trabajo (DAW).
+   - https://www.youtube.com/watch?v=VJfMhuQYshA
  - Instrumentos musicales electrónicos.
+   - https://www.youtube.com/watch?v=cxEkKVGRtrs
  - Secuenciadores y programación MIDI
  - Sintetizadores, samplers y cajas de ritmos.
  - Grabación, efectos y procesado MIDI.
