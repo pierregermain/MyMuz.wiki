@@ -13,9 +13,20 @@ Uso de Ableton Live:
  - Instrumentos musicales electrónicos.
    - https://www.youtube.com/watch?v=cxEkKVGRtrs
  - Secuenciadores y programación MIDI
+   - https://www.youtube.com/watch?v=e693oUvrOy0
+   - https://www.youtube.com/watch?v=iyRWykqjcyU&pp
+   - https://www.youtube.com/watch?v=-aTeWFzsy48
  - Sintetizadores, samplers y cajas de ritmos.
+   - https://www.youtube.com/watch?v=yttwGJumrrY&pp=ygUOc2ludGV0aXphZG9yZXM%3D
+   - https://www.youtube.com/watch?v=rI1qZadbONA&pp=ygUIc2FtcGxlcnM%3D
+    - https://www.youtube.com/watch?v=4d89S-jOsfY&t=1s
  - Grabación, efectos y procesado MIDI.
+    https://www.youtube.com/watch?v=Bg2lXlQNAcc&pp=ygUOZ3JhYmFjaW9uIG1pZGk%3D
+    https://www.youtube.com/watch?v=G2DXxaLU6kc&pp=ygUMZWZlY3RvcyBtaWRp
+    https://www.youtube.com/watch?v=hm0fGKMN8Do
  - Introducción a la mezcla y al uso de procesadores de audio
+    https://www.youtube.com/watch?v=CC6394V_s6c
+    https://www.youtube.com/watch?v=1vV4qLyOz54
 
 Síntesis y sampling - Nivel 2 (2º trimestre)
  - Aspectos avanzados de Ableton LIve Suite
