@@ -55,3 +55,4 @@ Procesado y mezcla - Nivel 3 (3er trimestre)
  - Mezcla y procesado y automatización.
  - Introducción a la masterización y a la distribución digital.
  - Industria musical
+   - Listado labels: https://labelsbase.net/
