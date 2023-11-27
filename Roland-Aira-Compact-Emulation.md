@@ -23,3 +23,4 @@ https://www.meldaproduction.com/MAutoPitch
 # Roland Aira Compact S-1
 
 It's the Roland 101
+https://tal-software.com/products/tal-bassline-101
