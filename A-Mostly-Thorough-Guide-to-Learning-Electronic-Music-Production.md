@@ -9,7 +9,7 @@ En este video recomiendas las siguientes fases: Ver guía Red Means Recording - 
 
 [Whosampled.com:](https://www.whosampled.com/)
 
-[Beatport.com:] (https://www.beatport.com/)
+[Beatport.com:](https://www.beatport.com/)
 
 Felipe Gordon: https://online.iomusic.academy/p/how-i-produce-with-felipe-gordon
 
