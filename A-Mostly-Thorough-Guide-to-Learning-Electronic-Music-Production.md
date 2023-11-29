@@ -5,14 +5,18 @@ En este video recomiendas las siguientes fases: Ver guía Red Means Recording - 
 
 ## 1. Genre
 
-Ishkur’s Guide to Electronic Music: [https://music.ishkur.com/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbXJTNXFURERUYlE0aDhRamNsTlhJU2NmVUpTZ3xBQ3Jtc0ttbVhkbTR6elU1RHpKLTRFdTd5dFc3a3k5d09tS1NOcEc0bHBDWHZ4VV9DclZRUW15M195Snc0VEtFMXNfRWNFSWZVa19BSjE1cDBnaUZhemhlMVJGLVJYZWtxaDExdzdjdV9GenBDTkMxTEx3cDhuOA&q=https%3A%2F%2Fmusic.ishkur.com%2F&v=Zk2xso7HZIs)
+[Ishkur’s Guide to Electronic Music:](https://music.ishkur.com/)
 
-Whosampled.com: [https://www.whosampled.com/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbFBGSUVQMm1wQUp4cU9pSzdtLVlQeGQ4dVlYd3xBQ3Jtc0tuTkVlVUhHTHZqQjdWX0dFc2hNY3NXYjFVVXprVWJ6a3JYYlBpXzNoemc1N1hOS3hUSC02TFI3X2k1R1J6Q2RrMW1kUDQzaHZJakIwcXMyT3pDVTd3WnI5NmRUSC16RWNYakowajV2eHFST3lpeWdsRQ&q=https%3A%2F%2Fwww.whosampled.com%2F&v=Zk2xso7HZIs)  
+[Whosampled.com:](https://www.whosampled.com/)
 
-Beatport.com: [https://www.beatport.com/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbVdLS2FXeDE1YnpuVHgzRS1rN2dxMy01MXpBd3xBQ3Jtc0tsZE5TeWp4aENITE0tOVpRN2o2WGVZV0h3c0dwTC05MWJ4QV9VaGlSakZ3X25nX3k1cURKRWdwYjFvOWNvd1V6cUxTWW04T3daUnh1TGxmUzh2S0F5dFB0R2ZpQUp1QXp1TVJUSExRZU45Qks4bWREMA&q=https%3A%2F%2Fwww.beatport.com%2F&v=Zk2xso7HZIs)
+[Beatport.com:] (https://www.beatport.com/)
+
+Felipe Gordon: https://online.iomusic.academy/p/how-i-produce-with-felipe-gordon
+
+
 
 # 2. Synthesis
-Syntorial: [https://www.syntorial.com/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbHBibkp1ZXdsZXAzRUFiZGZtRkFNS3Ezc1FMZ3xBQ3Jtc0trT0ZRdy16SkhhYWUzdTNCWXJETGw1SXM3WXJKYlBJa3NkSGZtLTBXWnExWVNsbEdaY21DOEM3cnpKSnBLXzFVcDFBVjlVZEJfcnJ0dC1IaHI1eXZVNFB3REJMdU5sSnRhOU1sUFo0N0VLZjZSMjhtVQ&q=https%3A%2F%2Fwww.syntorial.com%2F&v=Zk2xso7HZIs)  
+Syntorial: [https://www.syntorial.com/]
 
 Learning Synthesis Ableton: [https://learningsynths.ableton.com/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbnZMYTBMSEF3MDI5SW91UGo0TjFNdVdvZlZnZ3xBQ3Jtc0ttWktsVEE1WnRadEhaZWJvVVpyYlUwRDlkRkJVTEQ4d0duQTQwMmh2TFJ5S0JXRWQweUU3WXpRVEo0VURtNk15eklYa0NNZmJMQ0RLOV83bzNHeWV2d2lpakFoSkZBczRWWW5OdTVCSjNOZTk1c2drZw&q=https%3A%2F%2Flearningsynths.ableton.com%2F&v=Zk2xso7HZIs)  
 
