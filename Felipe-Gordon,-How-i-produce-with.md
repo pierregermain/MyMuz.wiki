@@ -8,4 +8,6 @@ https://online.iomusic.academy/p/how-i-produce-with-felipe-gordon
   -  Instalar el dmg y pkg. Los samples se quedan en /Users/Shared
   -  AU Instruments > Stereo https://www.youtube.com/watch?v=RfWCoht6sK8
 
+- Grabamos el Kick y hacemos quantize!
+
 
