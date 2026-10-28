@@ -1,3 +1,5 @@
+<domain>/transfer-music
+
 ```
   1. Navigate to the streamrip repo:
   z nathom-streamrip
