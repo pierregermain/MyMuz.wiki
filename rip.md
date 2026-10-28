@@ -1,7 +1,6 @@
-First import
-```
-<domain>/transfer-music
-```
+First import using browser `<domain>/transfer-music`
+
+and get `<your-url>`
 
 1. Navigate to the streamrip repo:
 ```
